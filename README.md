@@ -4,7 +4,7 @@ Air Quality Index Prediction using Machine Learning Regression Algorithms.
 
 A Machine Learning regression project that predicts the Air Quality Index (AQI) using air-pollutant measurements and weather-related features.
 
-This project was developed as part of the **Data Science, AI & ML Using Python** course at **Ardent**.
+This project was developed as part of the **Data Science, AI & ML Using Python** course at **Ardent Computech PVT LTD**.
 
 ## Project Overview
 
@@ -104,11 +104,28 @@ No local Jupyter Notebook installation is required.
 
 ## Project Structure
 
-```text
-Air-Quality-Index-Prediction/
+`Air-Quality-Index-Prediction/
 │
-├── Air_Quality_index_model.ipynb
-├── air_quality_index_dataset.csv
-├── model_evaluation_results.md
+├── notebook/
+│   └── Air_Quality_index_model.ipynb
+│
+├── dataset/
+│   └── air_quality_index_dataset.csv
+│
+├── certificate/
+│   └── Ardent_Internship_Certificate.pdf
+│
+├── README.md
 ├── requirements.txt
-└── README.md
+└── model_evaluation_results.md
+
+## Internship Certificate
+
+This project was completed as part of the
+Industrial Internship Program at Ardent Computech Pvt. Ltd.
+
+- Program: Data Science, Artificial Intelligence and Machine Learning Using Python
+- Duration: April 9, 2026 – July 30, 2026
+- Project: AI Based Air Quality Index Prediction
+
+The internship certificate is available in the `certificate/` folder.
